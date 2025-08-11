@@ -1,0 +1,226 @@
+body {
+    scroll-behavior: smooth;
+    background-color: #0d0d1a;
+    color: #fff;
+}
+section {
+    padding: 60px 0;
+}
+.hero {
+    height: 100vh;
+    overflow: hidden;
+}
+#starfield {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    background: radial-gradient(ellipse at center, #0d0d1a 0%, #000 100%);
+}
+.skills i {
+    font-size: 3rem;
+    margin: 10px;
+}
+/* Dark mode cards */
+.card {
+    background-color: #1e1e1e;
+    border: none;
+    color: #f8f9fa;
+}
+.card .btn {
+    background-color: #0d6efd;
+    border: none;
+}
+.card .btn:hover {
+    background-color: #0b5ed7;
+}
+/* Dark section backgrounds */
+.bg-light {
+    background-color: #1c1c1c !important;
+}
+/* Links */
+a {
+    color: #0d6efd;
+}
+a:hover {
+    color: #0b5ed7;
+}
+/* Footer */
+footer {
+    background-color: #000;
+}
+.about-section {
+    background: linear-gradient(to bottom, rgba(28, 28, 28, 0.95), rgba(13, 13, 26, 0.95));
+}
+
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-pic:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.7);
+}
+
+.badge {
+    font-size: 1rem;
+    padding: 0.6em 1.2em;
+    border-radius: 50px;
+}
+
+.about-section {
+    background: linear-gradient(to bottom, rgba(28, 28, 28, 0.95), rgba(13, 13, 26, 0.95));
+    overflow: hidden;
+}
+
+/* Star layers */
+.stars, .stars2, .stars3 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200%;
+    height: 200%;
+    background-repeat: repeat;
+    background-size: 400px 400px; /* ensures pattern repeats nicely */
+    animation: moveStars linear infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Brighter, denser star field */
+.stars {
+    background-image:
+        radial-gradient(2px 2px at 20px 30px, rgba(255,255,255,0.9), transparent),
+        radial-gradient(2px 2px at 100px 150px, rgba(255,255,255,0.9), transparent),
+        radial-gradient(1px 1px at 200px 80px, rgba(255,255,255,0.9), transparent),
+        radial-gradient(1.5px 1.5px at 300px 250px, rgba(255,255,255,0.9), transparent),
+        radial-gradient(2px 2px at 400px 50px, rgba(255,255,255,0.9), transparent);
+    animation-duration: 120s;
+}
+
+.stars2 {
+    background-image:
+        radial-gradient(1px 1px at 50px 60px, rgba(255,255,255,0.8), transparent),
+        radial-gradient(2px 2px at 150px 100px, rgba(255,255,255,0.8), transparent),
+        radial-gradient(1px 1px at 300px 200px, rgba(255,255,255,0.8), transparent),
+        radial-gradient(1px 1px at 350px 300px, rgba(255,255,255,0.8), transparent);
+    animation-duration: 200s;
+}
+
+.stars3 {
+    background-image:
+        radial-gradient(1px 1px at 70px 80px, rgba(255,255,255,0.7), transparent),
+        radial-gradient(1px 1px at 250px 150px, rgba(255,255,255,0.7), transparent),
+        radial-gradient(1px 1px at 450px 250px, rgba(255,255,255,0.7), transparent);
+    animation-duration: 300s;
+}
+
+/* Star movement */
+@keyframes moveStars {
+    from { transform: translateY(0); }
+    to { transform: translateY(-200px); }
+}
+
+#projects {
+    color: #fff !important;
+}
+
+#projects .text-muted {
+    color: #fff !important;
+}
+
+/* Project image hover effect */
+.project-img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 8px;
+}
+.project-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 25px rgba(13, 110, 253, 0.5);
+}
+
+/* Card styling */
+.card {
+  border: none;
+  overflow: hidden;
+}
+.card ul {
+  padding-left: 20px;
+}
+.card ul li {
+  margin-bottom: 6px;
+}
+
+/* Contact section cards */
+.contact-card {
+    background-color: rgba(30, 30, 30, 0.85);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: all 0.3s ease;
+}
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+}
+
+/* Contact form */
+.contact-section {
+    background: linear-gradient(to bottom, rgba(28, 28, 28, 0.95), rgba(13, 13, 26, 0.95));
+    overflow: hidden;
+}
+#contact {
+  position: relative;
+  overflow: hidden;
+}
+.contact-form {
+    background-color: rgba(30, 30, 30, 0.95);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+.contact-form .form-control {
+    background-color: #1c1c1c;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px;
+}
+.contact-form .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 8px rgba(13, 110, 253, 0.5);
+}
+.contact-form button {
+    border-radius: 8px;
+    padding: 0.75rem;
+}
+
+#contact input::placeholder,
+#contact textarea::placeholder {
+  color: white;
+  opacity: 1;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+
+
